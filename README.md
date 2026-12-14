@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Younes Mahfoudi
 
-Full-stack developer turned tech lead and manager, based in Bordeaux, France. I build web applications for the healthcare sector, and I enjoy growing a team as much as shipping code.
+Based in Bordeaux, France. I build web applications for the healthcare sector, and I enjoy growing a team as much as shipping code.
 
 ## 🔧 What I do
 - Front-end development with Vue / TypeScript and component architecture
