@@ -17,6 +17,3 @@ Based in Bordeaux, France. I build web applications for the healthcare sector, a
 - Open-source contributions
 - Conversations about applied AI for developers and technical management
 - My side project, OCAB: a ride-sharing price comparison app that forms groups around airports and train stations
-
-## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/your-profile) · your.email@example.com
